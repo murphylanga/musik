@@ -114,6 +114,9 @@
             color: #bae6fd;
             line-height: 1.5;
         }
+                .img-link { display: block; text-decoration: none; }
+        .img-link img { transition: transform 0.25s ease, filter 0.25s ease; }
+        .img-link:hover img { transform: scale(1.02); filter: brightness(1.12); }
         .card-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
         .action-btn {
             flex: 1 1 calc(50% - 10px); min-width: 125px; display: flex; align-items: center; justify-content: center;
@@ -208,7 +211,7 @@
 
             <div class="playlist-card featured-card">
                 <div class="card-header">
-                    <img src="Highlight.jpg" class="img-playlist" alt="The Longest Night">
+                    <a href="https://open.spotify.com/intl-de/album/1gbKizADwhes8wOKMJmvXg" target="_blank" class="img-link" aria-label="The Longest Night"><img src="Highlight.jpg" class="img-playlist" alt="The Longest Night"></a>
                     <div>
                         <span class="artist-tag">🎄 Jetzt verfügbar • Murphy & The Ziggys</span>
                         <div class="link-title">The Longest Night (Weihnachtsalbum)</div>
@@ -234,7 +237,7 @@
 
             <div class="playlist-card presave-card">
                 <div class="card-header">
-                    <img src="presave.jpg" class="img-playlist" alt="Close in the Candlelight">
+                    <a href="https://save-it.cc/artistfy/6hWYD8v3" class="img-link" aria-label="Close in the Candlelight"><img src="presave.jpg" class="img-playlist" alt="Close in the Candlelight"></a>
                     <div>
                         <span class="artist-tag presave-tag">🕯️ Nächster Pre-Save • The Cyrus Protocol</span>
                         <div class="link-title">Close in the Candlelight (Christmas Soul EP)</div>
@@ -253,7 +256,7 @@
             <!-- Englische Version: The Screen Between Us -->
             <div class="playlist-card featured-card">
                 <div class="card-header">
-                    <img src="The Screen between us.jpg" class="img-playlist" alt="The Screen Between Us">
+                    <a href="https://open.spotify.com/intl-de/album/3tePL1ggvNAAdWNHyrcx8I" target="_blank" class="img-link" aria-label="The Screen Between Us"><img src="The Screen between us.jpg" class="img-playlist" alt="The Screen Between Us"></a>
                     <div>
                         <span class="artist-tag">🇬🇧 Englische Version • The Cyrus Protocol</span>
                         <div class="link-title">The Screen Between Us (Single)</div>
@@ -271,7 +274,7 @@
             <!-- Deutsche Version: Nur noch ein Satz -->
             <div class="playlist-card featured-card">
                 <div class="card-header">
-                    <img src="Nur noch ein Satz.jpg" class="img-playlist" alt="Nur noch ein Satz">
+                    <a href="https://open.spotify.com/intl-de/track/22ffpXVhWptINPlmdUyI8b?autoplay_ok=1" target="_blank" class="img-link" aria-label="Nur noch ein Satz"><img src="Nur noch ein Satz.jpg" class="img-playlist" alt="Nur noch ein Satz"></a>
                     <div>
                         <span class="artist-tag">🇩🇪 Deutsche Version • Murphy & The Ziggys</span>
                         <div class="link-title">Nur noch ein Satz (Single)</div>
@@ -292,7 +295,7 @@
             <!-- Album: Letter from the Floor -->
             <div class="playlist-card">
                 <div class="card-header">
-                    <img src="Letter from the Floor.jpg" class="img-playlist" alt="Letter from the Floor">
+                    <a href="https://open.spotify.com/intl-de/album/6srsOD8VJqfIUathO8x0iF" target="_blank" class="img-link" aria-label="Letter from the Floor"><img src="Letter from the Floor.jpg" class="img-playlist" alt="Letter from the Floor"></a>
                     <div>
                         <span class="artist-tag">Funk, Soul & Nu Disco • The Cyrus Protocol</span>
                         <div class="link-title">Letter from the Floor (EP)</div>
@@ -310,7 +313,7 @@
             <!-- Album: Midnight Glow (NEU) -->
             <div class="playlist-card">
                 <div class="card-header">
-                    <img src="Midnight.jpg" onerror="this.onerror=null; this.src='Letter from the Floor.jpg';" class="img-playlist" alt="Midnight Glow">
+                    <a href="https://open.spotify.com/intl-de/album/0hS05FTPDzD33yGECKeaXi" target="_blank" class="img-link" aria-label="Midnight Glow"><img src="Midnight.jpg" onerror="this.onerror=null; this.src='Letter from the Floor.jpg';" class="img-playlist" alt="Midnight Glow"></a>
                     <div>
                         <span class="artist-tag">Disco, Funk & Soul • The Cyrus Protocol</span>
                         <div class="link-title">Midnight Glow (Album)</div>
@@ -327,7 +330,7 @@
             <!-- Album: Oceans Away, Hearts Alight -->
             <div class="playlist-card">
                 <div class="card-header">
-                    <img src="Oceans Away, Hearts Alight.jpg" class="img-playlist" alt="Oceans Away, Hearts Alight">
+                    <a href="https://open.spotify.com/intl-de/album/0TZTFxhQBQgGpM8yK63o99" target="_blank" class="img-link" aria-label="Oceans Away, Hearts Alight"><img src="Oceans Away, Hearts Alight.jpg" class="img-playlist" alt="Oceans Away, Hearts Alight"></a>
                     <div>
                         <span class="artist-tag">Indie Pop & Rock • Murphy & The Ziggys</span>
                         <div class="link-title">Oceans Away, Hearts Alight (Album)</div>
@@ -348,7 +351,7 @@
             <!-- Weihnachts-Playlist -->
             <div class="playlist-card">
                 <div class="card-header card-header-wide">
-                    <img src="PL11_Thumpnail.jpg" class="img-playlist img-thumb-wide" alt="Christmas">
+                    <a href="https://www.youtube.com/playlist?list=PLIdrICwyhdX6NkGEuW7RonKX-1whgPqoA" target="_blank" class="img-link" aria-label="Christmas"><img src="PL11_Thumpnail.jpg" class="img-playlist img-thumb-wide" alt="Christmas"></a>
                     <div>
                         <span class="artist-tag">YouTube Special</span>
                         <div class="link-title">Murphy & The Ziggys Christmas</div>
@@ -364,7 +367,7 @@
             <!-- Reggae auf Fränkisch und Englisch -->
             <div class="playlist-card">
                 <div class="card-header card-header-wide">
-                    <img src="PL17_Thumpnail.jpg" class="img-playlist img-thumb-wide" alt="AI Reggae">
+                    <a href="https://www.youtube.com/playlist?list=PLGcXQnapfUhg" target="_blank" class="img-link" aria-label="AI Reggae"><img src="PL17_Thumpnail.jpg" class="img-playlist img-thumb-wide" alt="AI Reggae"></a>
                     <div>
                         <span class="artist-tag">YouTube Special • Fränkisch & Englisch</span>
                         <div class="link-title">Island Riddims & Franggn Dub 💨 The Ultimate AI Reggae</div>
