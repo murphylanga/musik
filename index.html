@@ -48,7 +48,7 @@
         }
         .lang-switch-prominent {
             display: flex; align-items: center; gap: 12px; margin-bottom: 22px;
-            background: rgba(10, 10, 12, 0.85); backdrop-filter: blur(10px);
+            background: rgba(10, 10, 12, 0.85); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
             padding: 6px 16px; border-radius: 25px;
             border: 2px solid rgba(116, 172, 202, 0.6);
             box-shadow: 0 4px 15px rgba(0,0,0,0.6);
@@ -171,6 +171,13 @@
         .link-button.musicful-btn { background: linear-gradient(135deg, rgba(10, 10, 12, 0.9), rgba(133, 255, 0, 0.15)); border: 1.5px solid rgba(133, 255, 0, 0.6); }
         .link-button.musicful-btn:hover { background: linear-gradient(135deg, rgba(20, 20, 25, 0.95), rgba(133, 255, 0, 0.28)); border-color: #85ff00; box-shadow: 0 0 20px rgba(133, 255, 0, 0.4); }
 
+        /* Mini-Leiste unter Musicful */
+        .creative-bar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px; padding: 6px 12px; margin-top: -8px; margin-bottom: 15px; background: rgba(116, 172, 202, 0.05); border: 1px solid rgba(116, 172, 202, 0.3); border-radius: 10px; font-size: 0.76em; }
+        .creative-bar-title { color: #74ACCA; font-weight: 700; letter-spacing: 0.5px; }
+        .creative-bar-links { display: flex; gap: 6px; flex-wrap: wrap; }
+        .creative-bar-link { color: #ffffff; text-decoration: none; background: rgba(255, 255, 255, 0.08); padding: 4px 10px; border-radius: 6px; border: 1px solid rgba(116, 172, 202, 0.4); font-weight: 600; transition: all 0.2s ease; }
+        .creative-bar-link:hover { background: rgba(116, 172, 202, 0.28); border-color: #74ACCA; box-shadow: 0 0 10px rgba(116, 172, 202, 0.55); transform: translateY(-1px); }
+
         .tutorial-jump-card {
             display: flex; align-items: center; justify-content: space-between;
             background: linear-gradient(135deg, rgba(10, 10, 12, 0.9), rgba(30, 144, 255, 0.22));
@@ -209,6 +216,7 @@
 
         .footer-nav { margin-top: 15px; text-align: center; padding: 0 10px; }
         .footer-nav a { color: rgba(255, 255, 255, 0.7); text-decoration: none; font-size: 0.9em; letter-spacing: 1px; transition: color 0.3s; border-bottom: 1px dashed rgba(255,255,255,0.4); padding-bottom: 2px; }
+        .footer-nav a:hover { color: #74ACCA; border-bottom-color: #74ACCA; }
         
         @keyframes pulseGlowWhite {
             0% { box-shadow: 0 0 10px rgba(255, 255, 255, 0.15); border-color: rgba(255, 255, 255, 0.3); }
@@ -294,26 +302,24 @@
                     <span class="action-arrow">➔</span>
                 </a>
 
-					<!-- POSITION 3: Musicful Artist Profile -->
-					<a href="https://www.musicful.ai/artist/2gp1co7r/" target="_blank" class="link-button musicful-btn">
-						<img src="Musikful.jpg" class="img-round" alt="Musicful AI">
-						<div class="link-text">
-							<span class="link-title">Musicful Artist Profile 🎶</span>
-							<span class="link-desc">Listen to my latest songs directly on Musicful</span>
-						</div>
-					</a>
-
-					<!-- Subtle Mini-Bar for App & Web directly below -->
-					<div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px; padding: 6px 12px; margin-top: -8px; margin-bottom: 15px; background: rgba(116, 172, 202, 0.05); border: 1px solid rgba(116, 172, 202, 0.3); border-radius: 10px; font-size: 0.76em;">
-						<span style="color: #74ACCA; font-weight: 700; letter-spacing: 0.5px;">✨ Get Creative Yourself:</span>
-						<div style="display: flex; gap: 6px; flex-wrap: wrap;">
-							<a href="https://www.musicful.ai/?utm_source=youtube-c&utm_medium=organic+video&utm_campaign=Murphylanga,260410,chenxuan" target="_blank" style="color: #ffffff; text-decoration: none; background: rgba(255,255,255,0.08); padding: 4px 10px; border-radius: 6px; border: 1px solid rgba(116,172,202,0.4); font-weight: 600;">🌐 Web</a>
-							<a href="https://play.google.com/store/apps/details?id=com.musicful.android&referrer=utm_source%3Dyoutube-c%26utm_medium%3Dcpc%26utm_campaign%3DMurphylanga%252C260410%252Cchenxuan" target="_blank" style="color: #ffffff; text-decoration: none; background: rgba(255,255,255,0.08); padding: 4px 10px; border-radius: 6px; border: 1px solid rgba(255,255,255,0.15); font-weight: 600;">▶️ Google Play</a>
-							<a href="https://apps.apple.com/app/apple-store/id6740258878?pt=126121139&ct=Murphylanga,260410,chenxuan&mt=8" target="_blank" style="color: #ffffff; text-decoration: none; background: rgba(255,255,255,0.08); padding: 4px 10px; border-radius: 6px; border: 1px solid rgba(255,255,255,0.15); font-weight: 600;">🍎 App Store</a>
-						</div>
-					</div>
-
+                <!-- Musicful Profil -->
+                <a href="https://www.musicful.ai/artist/2gp1co7r/" target="_blank" class="link-button musicful-btn">
+                    <img src="Musikful.jpg" class="img-round" alt="Musicful AI">
+                    <div class="link-text">
+                        <span class="link-title">Musicful Artist Profile 🎶</span>
+                        <span class="link-desc">Listen to my latest songs directly on Musicful</span>
+                    </div>
                 </a>
+
+                <!-- Mini-Leiste: Musicful Web & Apps -->
+                <div class="creative-bar">
+                    <span class="creative-bar-title">✨ Get Creative Yourself:</span>
+                    <div class="creative-bar-links">
+                        <a href="https://www.musicful.ai/?utm_source=youtube-c&amp;utm_medium=organic+video&amp;utm_campaign=Murphylanga,260410,chenxuan" target="_blank" class="creative-bar-link">🌐 Web</a>
+                        <a href="https://play.google.com/store/apps/details?id=com.musicful.android&amp;referrer=utm_source%3Dyoutube-c%26utm_medium%3Dcpc%26utm_campaign%3DMurphylanga%252C260410%252Cchenxuan" target="_blank" class="creative-bar-link">▶️ Google Play</a>
+                        <a href="https://apps.apple.com/app/apple-store/id6740258878?pt=126121139&amp;ct=Murphylanga,260410,chenxuan&amp;mt=8" target="_blank" class="creative-bar-link">🍎 App Store</a>
+                    </div>
+                </div>
 
                 <a href="#tutorials" class="tutorial-jump-card">
                     <div>
